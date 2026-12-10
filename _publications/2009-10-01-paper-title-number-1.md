@@ -4,7 +4,7 @@ collection: publications
 category: manuscripts
 permalink: /publication/2009-10-01-paper-title-number-1
 date: 2009-10-01
-venue: 'Journal 1'
+venue: 'Journal of Phonetics'
 slidesurl: 'https://jessamyns.github.io/files/slides1.pdf'
 paperurl: 'https://jessamyns.github.io/files/paper1.pdf'
 bibtexurl: 'https://jessamyns.github.io/files/bibtex1.bib'
