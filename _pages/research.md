@@ -1,4 +1,5 @@
 ---
+layout: archive
 permalink: /research/
 title: "Research"
 author_profile: true
@@ -6,6 +7,8 @@ redirect_from:
   - /research/
   - /research.md
 ---
+
+{% include base_path %}
 
 [Publications](#publications) | [Conference Proceedings](#conference-proceedings) | [Presentations](#presentations) | [Invited talks](#invited-talks)
 
