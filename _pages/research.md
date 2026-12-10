@@ -7,7 +7,7 @@ redirect_from:
   - /research.md
 ---
 
-{% include toc %}
+[Publications](#publications) | [Conference Proceedings](#conference-proceedings) | [Presentations](#presentations) | [Invited talks](#invited-talks)
 
 ## Publications
 
