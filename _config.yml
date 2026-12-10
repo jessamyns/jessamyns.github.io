@@ -26,9 +26,9 @@ author:
   avatar           : "profile.png"
   name             : "Jessamyn Schertz"
   pronouns         : # example: "she/her"  
-  bio              : "Associate Professor"
-  location         : # "Earth"
-  employer         : "University of Toronto"
+  bio              : # "Associate Professor"
+  location         : "Toronto"
+  employer         : "University of Toronto Mississauga"
   uri              : # URL
   email            : "jessamyn.schertz@utoronto.ca" 
 
