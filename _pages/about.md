@@ -7,4 +7,4 @@ redirect_from:
   - /about.html
 ---
 
-I work in the [Department of Language Studies](https://github.com/academicpages/academicpages.github.io) at the University of Toronto Mississagua.
+I work in the [Department of Language Studies](https://github.com/academicpages/academicpages.github.io) at the University of Toronto Mississauga.
